@@ -1,0 +1,51 @@
+.category-filter {
+  position: fixed;
+  top: max(env(safe-area-inset-top, 0px), 0.5rem);
+  right: 1rem;
+  display: flex;
+  gap: 0.4rem;
+  z-index: 100;
+  padding: 0.4rem;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 2rem;
+}
+
+.category-filter__btn {
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.6);
+  padding: 0.4rem 0.7rem;
+  border-radius: 1.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  font-family: inherit;
+}
+
+.category-filter__btn:hover {
+  color: rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.category-filter__btn--active {
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+}
+
+/* On small screens, hide labels and only show icons */
+@media (max-width: 480px) {
+  .category-filter {
+    right: 0.5rem;
+    gap: 0.2rem;
+    padding: 0.3rem;
+  }
+
+  .category-filter__btn {
+    padding: 0.35rem 0.5rem;
+    font-size: 0.85rem;
+  }
+}
